@@ -59,13 +59,13 @@ conteneurisée et déployée en propre.
 
 | | |
 |---|---|
-| **IA & agents** | Python · LangChain · LangGraph · Dify · MCP · A2A · Ollama · llama.cpp · Open WebUI |
+| **IA & agents** | Python · LangChain · LangGraph · Dify · n8n · MCP · A2A · Ollama · llama.cpp · Open WebUI |
 | **Modèles & RAG** | PyTorch · TensorFlow · Hugging Face · sentence-transformers · LoRA / PEFT · Qdrant · Weaviate · pgvector · Chroma · Docling |
 | **Edge & IoT** | TinyML · LiteRT / TF Lite · ONNX Runtime · quantification · microcontrôleurs · vision embarquée |
 | **Back-end & API** | FastAPI · Flask · Pydantic · SQLAlchemy · Alembic · PostgreSQL · MySQL · Redis |
 | **Web & produit** | TypeScript · Next.js · React · Vite · Tailwind · Payload CMS · Recharts |
 | **Data** | pandas · scikit-learn · Spark · Scala · Hive · Hadoop · Jupyter |
-| **Infra & observabilité** | Docker · Compose · Caddy · Nginx · GitHub Actions · Linux / VPS · Langfuse · MinIO · Azure |
+| **Infra & observabilité** | Docker · Compose · Caddy · Nginx · GitHub Actions · Linux / VPS · Langfuse · Prometheus · Grafana · MinIO · Azure |
 
 ### Parcours
 
@@ -134,13 +134,13 @@ self-deployed.
 
 | | |
 |---|---|
-| **AI & agents** | Python · LangChain · LangGraph · Dify · MCP · A2A · Ollama · llama.cpp · Open WebUI |
+| **AI & agents** | Python · LangChain · LangGraph · Dify · n8n · MCP · A2A · Ollama · llama.cpp · Open WebUI |
 | **Models & RAG** | PyTorch · TensorFlow · Hugging Face · sentence-transformers · LoRA / PEFT · Qdrant · Weaviate · pgvector · Chroma · Docling |
 | **Edge & IoT** | TinyML · LiteRT / TF Lite · ONNX Runtime · quantisation · microcontrollers · embedded vision |
 | **Back-end & API** | FastAPI · Flask · Pydantic · SQLAlchemy · Alembic · PostgreSQL · MySQL · Redis |
 | **Web & product** | TypeScript · Next.js · React · Vite · Tailwind · Payload CMS · Recharts |
 | **Data** | pandas · scikit-learn · Spark · Scala · Hive · Hadoop · Jupyter |
-| **Infra & observability** | Docker · Compose · Caddy · Nginx · GitHub Actions · Linux / VPS · Langfuse · MinIO · Azure |
+| **Infra & observability** | Docker · Compose · Caddy · Nginx · GitHub Actions · Linux / VPS · Langfuse · Prometheus · Grafana · MinIO · Azure |
 
 #### Background
 
