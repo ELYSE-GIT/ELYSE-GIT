@@ -43,8 +43,11 @@ détection d'anomalies sur microcontrôleur, tracking par vision, conversion et
 quantification de modèles pour cibles contraintes. L'inférence là où la donnée
 naît — sans cloud, sans latence, sans céder la donnée.
 
-**vps-ai-lab** — Un banc d'essai de l'écosystème d'agents IA open source, sur un
-VPS 16 vCPU / 62 Go, sans GPU. Ce qui tient vraiment la route quand on n'a pas
+**vps-ai-lab** — Un banc d'essai de l'écosystème d'agents IA open source :
+frameworks d'orchestration, patterns agent/sous-agent, MCP et A2A, sur modèles
+**entièrement locaux**. Ollama, Qdrant, Dify, Open WebUI, Langfuse, Docling —
+derrière un point d'entrée unique, sans un seul port exposé. Le tout sur un VPS
+16 vCPU / 62 Go, **sans GPU** : ce qui tient vraiment la route quand on n'a pas
 de carte graphique à 10 000 €.
 
 **Nacreass** — Une boutique artisanale en ligne, Next.js + Payload CMS,
@@ -56,11 +59,13 @@ conteneurisée et déployée en propre.
 
 | | |
 |---|---|
-| **IA & agents** | Python · LLM agents & orchestration · TensorFlow · scikit-learn |
-| **Edge & IoT** | TinyML · TensorFlow Lite · ONNX · microcontrôleurs · vision embarquée |
-| **Data** | Spark · Scala · Hive · Hadoop · Jupyter |
-| **Web & produit** | TypeScript · Next.js · React · Payload CMS · PostgreSQL · Vue |
-| **Infra** | Docker · GitHub Actions · Azure · Linux / VPS · Make · Shell |
+| **IA & agents** | Python · LangChain · LangGraph · Dify · MCP · A2A · Ollama · llama.cpp · Open WebUI |
+| **Modèles & RAG** | PyTorch · TensorFlow · Hugging Face · sentence-transformers · LoRA / PEFT · Qdrant · Weaviate · pgvector · Chroma · Docling |
+| **Edge & IoT** | TinyML · LiteRT / TF Lite · ONNX Runtime · quantification · microcontrôleurs · vision embarquée |
+| **Back-end & API** | FastAPI · Flask · Pydantic · SQLAlchemy · Alembic · PostgreSQL · MySQL · Redis |
+| **Web & produit** | TypeScript · Next.js · React · Vite · Tailwind · Payload CMS · Recharts |
+| **Data** | pandas · scikit-learn · Spark · Scala · Hive · Hadoop · Jupyter |
+| **Infra & observabilité** | Docker · Compose · Caddy · Nginx · GitHub Actions · Linux / VPS · Langfuse · MinIO · Azure |
 
 ### Parcours
 
@@ -113,9 +118,12 @@ TinyML, anomaly detection on microcontrollers, vision tracking, model conversion
 and quantisation for constrained targets. Inference where the data is born — no
 cloud, no latency, no handing the data over.
 
-**vps-ai-lab** — A test bench for the open-source AI agent ecosystem, running on
-a 16 vCPU / 62 GB VPS with no GPU. Finding out what actually holds up when you
-don't have a €10,000 graphics card.
+**vps-ai-lab** — A test bench for the open-source AI agent ecosystem:
+orchestration frameworks, agent/sub-agent patterns, MCP and A2A, on **fully
+local models**. Ollama, Qdrant, Dify, Open WebUI, Langfuse, Docling — behind a
+single entry point, with not one exposed port. All on a 16 vCPU / 62 GB VPS
+with **no GPU**: finding out what actually holds up when you don't have a
+€10,000 graphics card.
 
 **Nacreass** — An online artisan store, Next.js + Payload CMS, containerised and
 self-deployed.
@@ -126,11 +134,13 @@ self-deployed.
 
 | | |
 |---|---|
-| **AI & agents** | Python · LLM agents & orchestration · TensorFlow · scikit-learn |
-| **Edge & IoT** | TinyML · TensorFlow Lite · ONNX · microcontrollers · embedded vision |
-| **Data** | Spark · Scala · Hive · Hadoop · Jupyter |
-| **Web & product** | TypeScript · Next.js · React · Payload CMS · PostgreSQL · Vue |
-| **Infra** | Docker · GitHub Actions · Azure · Linux / VPS · Make · Shell |
+| **AI & agents** | Python · LangChain · LangGraph · Dify · MCP · A2A · Ollama · llama.cpp · Open WebUI |
+| **Models & RAG** | PyTorch · TensorFlow · Hugging Face · sentence-transformers · LoRA / PEFT · Qdrant · Weaviate · pgvector · Chroma · Docling |
+| **Edge & IoT** | TinyML · LiteRT / TF Lite · ONNX Runtime · quantisation · microcontrollers · embedded vision |
+| **Back-end & API** | FastAPI · Flask · Pydantic · SQLAlchemy · Alembic · PostgreSQL · MySQL · Redis |
+| **Web & product** | TypeScript · Next.js · React · Vite · Tailwind · Payload CMS · Recharts |
+| **Data** | pandas · scikit-learn · Spark · Scala · Hive · Hadoop · Jupyter |
+| **Infra & observability** | Docker · Compose · Caddy · Nginx · GitHub Actions · Linux / VPS · Langfuse · MinIO · Azure |
 
 #### Background
 
