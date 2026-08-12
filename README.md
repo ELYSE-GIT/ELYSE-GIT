@@ -7,6 +7,21 @@ Fondateur de Madascitech · Île-de-France
 
 <sub>*Let's make this world a better place.*</sub>
 
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
 </div>
 
 ---
@@ -26,6 +41,16 @@ l'action. Avec les agents IA posés sur des bases techniques solides, on ne peut
 qu'accélérer. Reste la question qui décide de tout : **accélérer vers quoi ?**
 L'éthique n'est pas une case à cocher en fin de projet, c'est ce qui distingue
 un monde meilleur qu'hier d'un monde simplement plus rapide.
+
+### En ce moment
+
+| Chantier | Objet | Pile | État |
+|---|---|---|---|
+| **Madascitech** | IA privée pour l'entreprise | Ollama · LangChain · FastAPI | 🟢 actif |
+| **GovGenz** | Gouvernance ouverte, données publiques | FastAPI · React · PostgreSQL | 🟢 actif |
+| **vps-ai-lab** | Banc d'essai agents open source | Dify · Qdrant · Langfuse · Ollama | 🟢 actif |
+| **Nacreass** | Boutique artisanale en ligne | Next.js · Payload CMS · Docker | 🟡 en construction |
+| **Edge AI / IoT** | Inférence embarquée, hors cloud | TinyML · LiteRT · ONNX Runtime | 🔵 R&D |
 
 ### Ce que je construis
 
@@ -101,6 +126,16 @@ except action. With AI agents built on solid technical foundations, we can only
 go faster. Which leaves the question that decides everything: **faster toward
 what?** Ethics isn't a box you tick at the end of a project; it's what separates
 a world better than yesterday's from a world that is merely quicker.
+
+#### Right now
+
+| Project | What it is | Stack | Status |
+|---|---|---|---|
+| **Madascitech** | Private AI for business | Ollama · LangChain · FastAPI | 🟢 active |
+| **GovGenz** | Open governance, public data | FastAPI · React · PostgreSQL | 🟢 active |
+| **vps-ai-lab** | Open-source agent test bench | Dify · Qdrant · Langfuse · Ollama | 🟢 active |
+| **Nacreass** | Online artisan store | Next.js · Payload CMS · Docker | 🟡 building |
+| **Edge AI / IoT** | Embedded inference, off-cloud | TinyML · LiteRT · ONNX Runtime | 🔵 R&D |
 
 #### What I build
 
