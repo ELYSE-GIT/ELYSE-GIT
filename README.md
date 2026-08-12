@@ -65,12 +65,12 @@ conteneurisée et déployée en propre.
 ### Parcours
 
 Double licence **mathématiques–physique** à Sorbonne Université — Faculté des
-Sciences et Ingénierie, puis ingénierie à
-**EFREI Paris**. Data science et machine learning d'abord — vision, NLP, TinyML,
-data lakes et pipelines Spark. Puis le MLOps et le DevOps, parce qu'un modèle
-qui ne tourne nulle part ne sert à personne. Aujourd'hui, l'IA agentique, l'edge
-et le produit, avec la même conviction qu'au départ : la technologie ne vaut que
-par ce qu'elle rend possible pour les gens.
+Sciences et Ingénierie, puis ingénierie à **EFREI Paris**. Data science et
+machine learning d'abord — vision, NLP, TinyML, data lakes et pipelines Spark.
+Puis le MLOps et le DevOps, parce qu'un modèle qui ne tourne nulle part ne sert
+à personne. Aujourd'hui, l'IA agentique, l'edge et le produit, avec la même
+conviction qu'au départ : la technologie ne vaut que par ce qu'elle rend
+possible pour les gens.
 
 ### Me trouver
 
@@ -135,11 +135,11 @@ self-deployed.
 #### Background
 
 A double bachelor's in **mathematics and physics** at Sorbonne Université —
-Faculté des Sciences et Ingénierie, then engineering at **EFREI Paris**. Data science and machine learning first —
-vision, NLP, TinyML, data lakes and Spark pipelines. Then MLOps and DevOps,
-because a model that runs nowhere helps no one. Now agentic AI, edge and product
-work, with the same conviction I started with: technology is only worth what it
-makes possible for people.
+Faculté des Sciences et Ingénierie, then engineering at **EFREI Paris**. Data
+science and machine learning first — vision, NLP, TinyML, data lakes and Spark
+pipelines. Then MLOps and DevOps, because a model that runs nowhere helps no
+one. Now agentic AI, edge and product work, with the same conviction I started
+with: technology is only worth what it makes possible for people.
 
 #### Find me
 
